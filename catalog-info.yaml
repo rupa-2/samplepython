@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: samplepython
+  description: Python app that displays time - named samplepython
+  annotations:
+    github.com/project-slug: rupa-2/samplepython
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
